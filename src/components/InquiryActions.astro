@@ -1,0 +1,83 @@
+---
+import { ChevronDown, ChevronRight, Mail, MessageCircle } from "@lucide/astro";
+
+const { phoneNumber } = Astro.props;
+const internationalPhoneNumber =
+  typeof phoneNumber === "string" ? phoneNumber.trim() : "";
+const normalizedPhoneNumber = internationalPhoneNumber.replace(/\D/g, "");
+const hasValidPhoneNumber = /^\+[1-9]\d{7,14}$/.test(internationalPhoneNumber);
+const emailAddress = "contact@absolutehrsolution.in";
+const subject = "Website inquiry - Absolute HR Solution and Consultancy";
+const message =
+  "Hello Absolute HR Solution and Consultancy,\n\nI visited your website and would like to know more about your HR services.\n\nCould you please assist me?";
+const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(emailAddress)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+const outlookUrl = `https://outlook.office.com/mail/deeplink/compose?to=${encodeURIComponent(emailAddress)}&subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+const whatsappUrl = hasValidPhoneNumber
+  ? `https://wa.me/${normalizedPhoneNumber}?text=${encodeURIComponent(message)}`
+  : undefined;
+---
+
+<div class="inquiry-actions relative mt-8" data-reveal>
+  <details class="inquiry-menu">
+    <summary class="inline-flex min-h-12 cursor-pointer list-none items-center justify-center gap-3 rounded-md bg-navy px-6 text-sm font-semibold text-white transition hover:bg-[#183b58] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold [&::-webkit-details-marker]:hidden">
+      Send inquiry
+      <ChevronDown size={17} aria-hidden="true" class="inquiry-chevron transition-transform" />
+    </summary>
+    <div class="absolute left-0 top-[calc(100%+0.65rem)] z-20 w-[min(22rem,calc(100vw-2.5rem))] rounded-lg border border-slate-200 bg-white p-3 shadow-[0_16px_48px_rgba(16,42,67,0.16)] sm:p-4">
+      <p class="px-2 pb-2 text-xs leading-5 text-slate-600">
+        Choose email or WhatsApp. Email lets you select Gmail or Outlook. Review and send your prefilled message in the app.
+      </p>
+      <ul class="space-y-1">
+        <li>
+          <details class="inquiry-email-menu">
+            <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 rounded-md px-3 py-2 text-sm font-semibold text-navy transition hover:bg-[#f5f7fa] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold [&::-webkit-details-marker]:hidden">
+              <span class="flex items-center gap-3">
+                <Mail size={18} aria-hidden="true" />
+                Send inquiry via email
+              </span>
+              <ChevronRight size={16} aria-hidden="true" class="inquiry-email-chevron transition-transform" />
+            </summary>
+            <ul class="ml-9 mt-1 space-y-1 border-l border-slate-200 pl-2">
+              <li>
+                <a
+                  class="block rounded-md px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-[#f5f7fa] hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+                  href={gmailUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open Gmail
+                </a>
+              </li>
+              <li>
+                <a
+                  class="block rounded-md px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-[#f5f7fa] hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+                  href={outlookUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open Outlook
+                </a>
+              </li>
+            </ul>
+          </details>
+        </li>
+        {whatsappUrl && (
+          <li>
+            <a
+              class="flex min-h-11 items-center gap-3 rounded-md px-3 py-2 text-sm font-semibold text-navy transition hover:bg-[#f1fff6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#128c4a]"
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <MessageCircle size={18} aria-hidden="true" class="text-[#128c4a]" />
+              Send inquiry via WhatsApp
+            </a>
+          </li>
+        )}
+      </ul>
+    </div>
+  </details>
+  <p class="mt-4 max-w-xl text-xs leading-5 text-slate-500">
+    Your message is not sent or stored by this website. Email opens in your configured email app; WhatsApp opens a chat. Review and send each message yourself.
+  </p>
+</div>

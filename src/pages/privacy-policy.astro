@@ -1,0 +1,100 @@
+---
+import BaseLayout from "../components/BaseLayout.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+
+const description =
+  "Privacy notice for the Absolute HR Solution and Consultancy website, including information about email and WhatsApp contact links.";
+---
+
+<BaseLayout
+  title="Privacy Notice | Absolute HR Solution and Consultancy"
+  description={description}
+>
+  <SiteHeader />
+
+  <main id="main-content">
+    <section class="bg-[#f5f7fa] py-16 sm:py-20">
+      <div class="mx-auto max-w-4xl px-5 sm:px-8 lg:px-10">
+        <p class="section-eyebrow">Privacy</p>
+        <h1 class="section-title mt-4">Privacy Notice</h1>
+        <p class="mt-5 text-sm leading-7 text-slate-600">
+          This notice describes how the Absolute HR Solution and Consultancy
+          website handles information when you browse the site or choose to
+          contact us. Last updated: December 30, 2026.
+        </p>
+      </div>
+    </section>
+
+    <section class="bg-white py-14 sm:py-16">
+      <div class="mx-auto max-w-4xl space-y-10 px-5 sm:px-8 lg:px-10">
+        <section>
+          <h2 class="font-display text-xl font-bold text-navy">Who we are</h2>
+          <p class="mt-3 text-sm leading-7 text-slate-600">
+            This website represents Absolute HR Solution and Consultancy. For
+            privacy questions, contact us at
+            <a class="font-semibold text-navy underline underline-offset-4" href="mailto:contact@absolutehrsolution.in">contact@absolutehrsolution.in</a>.
+            No office address or business phone number is published here because
+            one has not been verified for this website.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-xl font-bold text-navy">Information you choose to share</h2>
+          <p class="mt-3 text-sm leading-7 text-slate-600">
+            This website does not have an inquiry submission or résumé upload
+            form. Email and WhatsApp buttons open the corresponding service with
+            a suggested message. Nothing is sent by clicking the link alone; if
+            you choose to send a message, the information in it is handled by
+            the email or WhatsApp service you use and delivered to the company.
+          </p>
+          <p class="mt-3 text-sm leading-7 text-slate-600">
+            If you email a résumé, you choose what personal information and
+            attachments to include. Please share only information relevant to
+            your inquiry or application, and avoid sending sensitive identity,
+            financial or health documents unless the company specifically
+            requests them through an appropriate channel.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-xl font-bold text-navy">External services and website operation</h2>
+          <p class="mt-3 text-sm leading-7 text-slate-600">
+            Gmail, Outlook and WhatsApp are operated by third parties. When you
+            open or use those services, their own privacy notices and settings
+            apply. This website does not control how those providers process
+            information.
+          </p>
+          <p class="mt-3 text-sm leading-7 text-slate-600">
+            The site is hosted online. The hosting provider may process
+            technical request information to deliver, protect and troubleshoot
+            the website. This site does not currently use on-site analytics or
+            advertising tools.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-xl font-bold text-navy">How to ask about your information</h2>
+          <p class="mt-3 text-sm leading-7 text-slate-600">
+            For questions about a message or résumé you sent to the company,
+            contact
+            <a class="font-semibold text-navy underline underline-offset-4" href="mailto:contact@absolutehrsolution.in">contact@absolutehrsolution.in</a>
+            from the email address you used and describe your request. The
+            company can review the information it holds and respond, subject to
+            applicable record-keeping requirements.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-xl font-bold text-navy">Updates to this notice</h2>
+          <p class="mt-3 text-sm leading-7 text-slate-600">
+            This notice may be updated if the website’s features or information
+            handling changes. The date at the top indicates the latest revision.
+          </p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <SiteFooter />
+</BaseLayout>

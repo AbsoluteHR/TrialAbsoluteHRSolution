@@ -1,0 +1,66 @@
+---
+import { ArrowUpRight, Mail } from "@lucide/astro";
+---
+
+<footer class="bg-navy text-white">
+  <div class="mx-auto grid max-w-7xl gap-12 px-5 py-14 sm:px-8 md:grid-cols-[1.4fr_.8fr_.8fr] lg:px-10 lg:py-16">
+    <div>
+      <a class="inline-flex items-center gap-3" href="/#home" aria-label="Absolute HR home">
+        <img
+          src="/assets/logosmallpurple.png"
+          alt="Absolute HR Solution and Consultancy"
+          width="200"
+          height="58"
+          class="h-auto w-40 rounded bg-white px-2 py-1"
+          loading="lazy"
+        />
+      </a>
+      <p class="mt-5 max-w-md text-sm leading-7 text-slate-300">
+        Absolute HR Solution and Consultancy supports organizations with HR
+        services, payroll processing, recruitment and regulatory compliance.
+      </p>
+      <a
+        class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-white transition hover:text-gold"
+        href="mailto:contact@absolutehrsolution.in"
+      >
+        <Mail size={16} aria-hidden="true" />
+        contact@absolutehrsolution.in
+        <ArrowUpRight size={14} aria-hidden="true" />
+      </a>
+    </div>
+
+    <div>
+      <h2 class="text-sm font-bold uppercase tracking-[0.13em] text-white">Explore</h2>
+      <ul class="mt-5 space-y-3 text-sm text-slate-300">
+        <li><a class="transition hover:text-white" href="/#about">About us</a></li>
+        <li><a class="transition hover:text-white" href="/#services">Our services</a></li>
+        <li><a class="transition hover:text-white" href="/#industries">Industries</a></li>
+        <li><a class="transition hover:text-white" href="/#recruitment">Recruitment</a></li>
+        <li><a class="transition hover:text-white" href="/#contact">Contact us</a></li>
+        <li><a class="transition hover:text-white" href="/privacy-policy/">Privacy notice</a></li>
+        <li><a class="transition hover:text-white" href="/site-notice/">Site notice</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="text-sm font-bold uppercase tracking-[0.13em] text-white">Company profile</h2>
+      <p class="mt-5 text-sm leading-7 text-slate-300">
+        Read more about Absolute HR Solution and Consultancy.
+      </p>
+      <a
+        class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-white transition hover:text-gold"
+        href="/assets/Absolute_HR_Company_Profile.pdf"
+        download
+      >
+        Company Profile
+        <ArrowUpRight size={16} aria-hidden="true" />
+      </a>
+    </div>
+  </div>
+  <div class="border-t border-white/15">
+    <div class="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-slate-400 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10">
+      <p>&copy; {new Date().getFullYear()} Absolute HR Solution and Consultancy. All rights reserved.</p>
+      <a class="transition hover:text-white" href="/#home">Back to top</a>
+    </div>
+  </div>
+</footer>

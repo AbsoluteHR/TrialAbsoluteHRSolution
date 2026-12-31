@@ -1,0 +1,75 @@
+---
+import "../styles/global.css";
+
+const {
+  title = "Absolute HR Solution and Consultancy",
+  description = "HR consultancy, payroll, staffing and statutory compliance support tailored to your business.",
+  ogImage = "/assets/logosmallpurple.png",
+} = Astro.props;
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
+const socialImageUrl = new URL(ogImage, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102a43" />
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Absolute HR Solution and Consultancy" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={socialImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialImageUrl} />
+    <link rel="preload" as="image" href="/assets/logosmallpurple.png" />
+    <title>{title}</title>
+  </head>
+  <body class="min-h-screen bg-white font-sans text-charcoal antialiased">
+    <noscript>
+      <style>
+        .site-loader { display: none !important; }
+      </style>
+    </noscript>
+    <div
+      class="site-loader"
+      data-site-loader
+      role="status"
+      aria-live="polite"
+      aria-label="Loading Absolute HR Solution and Consultancy"
+    >
+      <div class="site-loader-content">
+        <img
+          src="/assets/logosmallpurple.png"
+          alt=""
+          aria-hidden="true"
+          width="500"
+          height="58"
+          fetchpriority="high"
+        />
+        <span class="site-loader-name">Absolute HR Solution and Consultancy</span>
+        <span class="site-loader-spinner" aria-hidden="true"></span>
+        <p class="site-loader-message" data-loader-message aria-live="polite">Loading page…</p>
+        <button class="site-loader-retry" type="button" data-loader-retry hidden>
+          Retry loading page
+        </button>
+        <span class="sr-only">Loading page</span>
+      </div>
+    </div>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <slot />
+    <script>
+      import { initializeSite } from "../scripts/site.js";
+
+      initializeSite();
+    </script>
+  </body>
+</html>

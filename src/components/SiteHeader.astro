@@ -1,0 +1,64 @@
+---
+import { ArrowUpRight, Menu, X } from "@lucide/astro";
+
+const navigation = [
+  { label: "Home", href: "/#home" },
+  { label: "About Us", href: "/#about" },
+  { label: "Services", href: "/#services" },
+  { label: "Industries", href: "/#industries" },
+  { label: "Recruitment", href: "/#recruitment" },
+  { label: "Contact Us", href: "/#contact" },
+];
+---
+
+<header class="site-header sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
+  <div class="mx-auto flex min-h-[76px] max-w-7xl items-center justify-between gap-2 px-5 sm:gap-5 sm:px-8 lg:px-10">
+    <a class="flex min-w-0 items-center gap-1" href="/#home" aria-label="Absolute HR Solution and Consultancy home">
+      <img
+        src="/assets/logosmallpurple.png"
+        alt="Absolute"
+        width="200"
+        height="58"
+        class="h-auto w-[112px] object-contain sm:w-[170px]"
+      />
+      <span class="max-w-[96px] border-l border-slate-200 pl-2 text-[9px] font-semibold uppercase leading-tight tracking-[0.07em] text-slate-500 sm:max-w-none sm:pl-3 sm:text-[11px] sm:tracking-[0.14em]">
+        HR Solution and<br />Consultancy
+      </span>
+    </a>
+
+    <button
+      class="menu-toggle inline-flex min-h-11 min-w-11 items-center justify-center rounded-md border border-slate-200 text-navy transition hover:border-gold hover:text-gold lg:hidden"
+      type="button"
+      aria-controls="primary-navigation"
+      aria-expanded="false"
+      aria-label="Open navigation menu"
+      data-nav-toggle
+    >
+      <Menu size={21} aria-hidden="true" data-menu-open-icon />
+      <X size={21} aria-hidden="true" data-menu-close-icon />
+    </button>
+
+    <nav
+      id="primary-navigation"
+      class="site-nav absolute left-0 right-0 top-full hidden flex-col gap-1 border-b border-slate-200 bg-white px-5 pb-5 pt-2 shadow-lg lg:static lg:flex lg:flex-row lg:items-center lg:gap-7 lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none"
+      aria-label="Main navigation"
+      data-nav-menu
+    >
+      {navigation.map((item) => (
+        <a
+          href={item.href}
+          class="nav-link rounded px-2 py-3 text-sm font-medium text-slate-700 transition hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold lg:px-0 lg:py-2"
+        >
+          {item.label}
+        </a>
+      ))}
+      <a
+        class="mt-2 inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-navy px-5 text-sm font-semibold text-white transition hover:bg-[#183b58] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold lg:ml-1 lg:mt-0"
+        href="/#contact"
+      >
+        Get in touch
+        <ArrowUpRight size={16} aria-hidden="true" />
+      </a>
+    </nav>
+  </div>
+</header>
