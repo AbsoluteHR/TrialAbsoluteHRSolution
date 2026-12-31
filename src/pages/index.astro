@@ -19,7 +19,7 @@ import SiteHeader from "../components/SiteHeader.astro";
 import { industries, services, strengths } from "../data/siteContent.js";
 
 const whatsappNumber = "+919899333767";
-const candidateEmailSubject = "Candidate Application - Your Name";
+const candidateEmailSubject = "Candidate application - Your name";
 const candidateEmailBody = [
   "Hello Absolute HR Solution and Consultancy,",
   "",
@@ -30,14 +30,14 @@ const candidateEmailBody = [
   "Relevant experience:",
   "Current location:",
   "Notice period:",
-  "Current and expected salary (if you are comfortable sharing):",
+  "Current and expected salaries (if you are comfortable sharing them):",
   "",
   "Thank you.",
 ].join("\n");
 const candidateEmailUrl =
   `mailto:contact@absolutehrsolution.in?subject=${encodeURIComponent(candidateEmailSubject)}&body=${encodeURIComponent(candidateEmailBody)}`;
 const description =
-  "Absolute HR Solution and Consultancy provides labour law consulting, payroll, statutory compliance, HR consultancy and recruitment support for businesses.";
+  "Absolute HR Solution and Consultancy provides labour law consulting, payroll, statutory compliance, HR consultancy, and recruitment support for businesses.";
 const socialImage = await getImage({
   src: heroImage,
   width: 1200,
@@ -128,7 +128,7 @@ const socialImage = await getImage({
         </div>
         <div class="flex items-center gap-3">
           <span class="h-8 w-[3px] bg-gold"></span>
-          <p class="text-sm font-semibold text-navy">Permanent, contract and project staffing</p>
+          <p class="text-sm font-semibold text-navy">Permanent, contractual, and project-based staffing</p>
         </div>
       </div>
     </section>
@@ -141,10 +141,10 @@ const socialImage = await getImage({
             Clear guidance for the people side of business.
           </h2>
           <p class="mt-6 text-base leading-8 text-slate-600">
-            Established in 2017 by Ms. Preeti Verma, with the assistance of
-            Mr. Rakesh Kumar Shrivastava, Absolute HR Solution and Consultancy
-            specializes in labour law compliance, payroll processing and
-            comprehensive end-to-end HR services.
+            Absolute HR Solution and Consultancy was established in 2017 by
+            Ms. Preeti Verma, with support from Mr. Rakesh Kumar Shrivastava.
+            The company specialises in labour law compliance, payroll
+            processing, and end-to-end HR services.
           </p>
           <p class="mt-4 text-base leading-8 text-slate-600">
             We provide expert guidance to businesses, simplifying HR management
@@ -167,14 +167,15 @@ const socialImage = await getImage({
           <div class="rounded-lg border border-slate-200 p-6">
             <p class="text-xs font-bold uppercase tracking-[0.14em] text-[#927444]">How we work</p>
             <p class="mt-3 text-sm leading-7 text-slate-600">
-              Practical HR support shaped around each organization's needs and
-              workforce.
+              We shape our practical HR support around each organisation's needs
+              and workforce.
             </p>
           </div>
           <div class="rounded-lg border border-slate-200 p-6">
             <p class="text-xs font-bold uppercase tracking-[0.14em] text-[#927444]">What guides us</p>
             <p class="mt-3 text-sm leading-7 text-slate-600">
-              Compliance, timely delivery, tailored service and confidentiality.
+              Our work is guided by compliance, timely delivery, tailored
+              service, and confidentiality.
             </p>
           </div>
         </div>
@@ -189,8 +190,8 @@ const socialImage = await getImage({
             <h2 class="section-title mt-4 max-w-2xl">HR support built around your business.</h2>
           </div>
           <p class="max-w-lg text-sm leading-7 text-slate-600 sm:text-base">
-            From day-to-day payroll to specialist licensing and recruitment,
-            explore the services Absolute HR provides.
+            Absolute HR provides services ranging from day-to-day payroll
+            processing to specialist licensing support and recruitment.
           </p>
         </div>
 
@@ -206,9 +207,9 @@ const socialImage = await getImage({
           <p class="section-eyebrow">Industries we serve</p>
           <h2 class="section-title mt-4">Relevant support for different workforces.</h2>
           <p class="mt-5 text-base leading-8 text-slate-600">
-            Absolute HR's published materials reference experience across
-            manufacturing, IT, healthcare and logistics, with recruitment
-            services also covering FMCG and engineering sectors.
+            Company materials describe experience across manufacturing, IT,
+            healthcare, and logistics. Recruitment services also cover the
+            FMCG and engineering sectors.
           </p>
         </div>
         <div class="grid grid-cols-2 gap-3 sm:grid-cols-3" data-reveal>
@@ -231,8 +232,8 @@ const socialImage = await getImage({
           <p class="section-eyebrow">Why Absolute HR</p>
           <h2 class="section-title mt-4">A considered approach to HR and compliance.</h2>
           <p class="mt-5 text-base leading-7 text-slate-600">
-            The principles behind the way we work, based on the company's
-            stated strengths and service commitments.
+            These principles reflect the company's stated strengths and service
+            commitments.
           </p>
         </div>
         <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
@@ -300,14 +301,14 @@ const socialImage = await getImage({
       <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <div class="grid gap-10 lg:grid-cols-[.8fr_1.2fr] lg:items-end" data-reveal>
           <div>
-            <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#e2c99e]">Recruitment solution</p>
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#e2c99e]">Recruitment solutions</p>
             <h2 class="mt-4 font-display text-3xl font-bold leading-tight tracking-[-0.03em] sm:text-4xl">
-              The right next step, for candidates and employers.
+              The right next step for candidates and employers.
             </h2>
           </div>
           <p class="max-w-2xl text-base leading-8 text-slate-300">
-            Absolute HR provides customized hiring support for core and non-core
-            roles, from entry level through senior positions, with permanent,
+            Absolute HR provides customised hiring support for core and non-core
+            roles, from entry-level to senior-level positions, with permanent,
             contractual and project-based staffing options.
           </p>
         </div>
@@ -327,7 +328,7 @@ const socialImage = await getImage({
               <ul class="mt-2 list-inside list-disc space-y-1 text-sm leading-6 text-slate-300">
                 <li>Your current role and relevant experience</li>
                 <li>Your location and notice period</li>
-                <li>Current and expected salary, if comfortable sharing</li>
+                <li>Current and expected salaries, if you are comfortable sharing them</li>
               </ul>
             </div>
             <a
@@ -339,7 +340,7 @@ const socialImage = await getImage({
               <ArrowUpRight size={15} aria-hidden="true" />
             </a>
             <p class="mt-4 text-xs leading-5 text-slate-400">
-              Attach your résumé in your email app before sending. This website
+              Attach your résumé to the email before sending it. This website
               does not upload or receive résumé files.
             </p>
           </article>
@@ -350,12 +351,12 @@ const socialImage = await getImage({
             </div>
             <h3 class="mt-6 font-display text-xl font-bold">For employers</h3>
             <p class="mt-3 text-sm leading-7 text-slate-300">
-              Contact us with your company name, experience required, skills
-              needed and salary offering.
+              Please share your company name, the required experience and
+              skills, and the salary offered.
             </p>
             <div class="mt-5 border-l-2 border-gold pl-4 text-xs leading-6 text-slate-300">
-              <p>Resume requests are charged at 8.33% of the offered salary; resumes are shared after payment confirmation.</p>
-              <p class="mt-2">If a candidate leaves within 3 months of joining, one replacement is provided without extra charges.</p>
+              <p>A fee equal to 8.33% of the offered salary applies to résumé requests. Résumés are shared once payment is confirmed.</p>
+              <p class="mt-2">If a candidate leaves within three months of joining, one replacement will be provided at no extra charge.</p>
             </div>
             <a
               class="mt-6 inline-flex min-h-11 items-center gap-2 rounded-md border border-white/40 px-5 text-sm font-semibold text-white transition hover:border-[#e2c99e] hover:text-[#e2c99e] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
@@ -377,7 +378,7 @@ const socialImage = await getImage({
           <h2 class="section-title mt-4">Let's talk about what your business needs.</h2>
           <p class="mt-5 text-base leading-8 text-slate-600">
             Send an enquiry and the Absolute HR team can discuss the right
-            support for your organization.
+            support for your organisation.
           </p>
 
           <div class="mt-8 flex items-start gap-4 rounded-md border border-slate-200 p-5">
@@ -404,9 +405,9 @@ const socialImage = await getImage({
 
         <div class="rounded-lg border border-slate-200 bg-white p-6 shadow-[0_12px_36px_rgba(16,42,67,0.07)] sm:p-9" data-reveal>
           <p class="section-eyebrow">Get in touch</p>
-          <h3 class="mt-3 font-display text-xl font-bold text-navy">Send an inquiry</h3>
+          <h3 class="mt-3 font-display text-xl font-bold text-navy">Send an enquiry</h3>
           <p class="mt-3 max-w-lg text-sm leading-7 text-slate-600">
-            Choose email or WhatsApp. For email, select Gmail or Outlook. We’ll prepare a message with our contact details for you to review and send.
+            Choose email or WhatsApp. For email, select Gmail or Outlook. We’ll prepare a message for you to review and send.
           </p>
           <InquiryActions phoneNumber={whatsappNumber} />
         </div>
@@ -419,9 +420,9 @@ const socialImage = await getImage({
           <p class="section-eyebrow">What happens next</p>
           <h2 class="section-title mt-4">A clear first step toward the right support.</h2>
           <p class="mt-5 text-base leading-8 text-slate-600">
-            Choose the contact option that works for you. Your email or WhatsApp
-            app opens with a suggested message; review it, add any relevant
-            details, and send it when you’re ready.
+            Choose the contact option that works for you. Your email or
+            WhatsApp service will open with a suggested message. Review it, add
+            any relevant details, and send it when you’re ready.
           </p>
         </div>
         <ol class="mt-9 grid gap-4 sm:grid-cols-3">
@@ -429,14 +430,14 @@ const socialImage = await getImage({
             <span class="text-xs font-bold uppercase tracking-[0.14em] text-[#927444]">Step 01</span>
             <h3 class="mt-3 font-display text-lg font-bold text-navy">Tell us what you need</h3>
             <p class="mt-2 text-sm leading-6 text-slate-600">
-              Share your HR, payroll, compliance or hiring requirements through email or WhatsApp.
+              Share your HR, payroll, compliance, or hiring requirements by email or WhatsApp.
             </p>
           </li>
           <li class="rounded-lg border border-slate-200 bg-white p-6" data-reveal>
             <span class="text-xs font-bold uppercase tracking-[0.14em] text-[#927444]">Step 02</span>
             <h3 class="mt-3 font-display text-lg font-bold text-navy">We review your message</h3>
             <p class="mt-2 text-sm leading-6 text-slate-600">
-              The team can review the details you choose to share and clarify anything needed.
+              The team can review the details you choose to share and follow up with any questions.
             </p>
           </li>
           <li class="rounded-lg border border-slate-200 bg-white p-6" data-reveal>
